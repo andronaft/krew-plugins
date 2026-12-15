@@ -4,7 +4,7 @@ A custom [Krew](https://krew.sigs.k8s.io/) index for kubectl plugins by [androna
 
 | Plugin | What it does | Source |
 |---|---|---|
-| `guard-workloads` | Checks Kubernetes manifests, Helm charts and Kustomize overlays against your cluster and fixes the files | [k8s-guardian](https://github.com/andronaft/k8s-guardian) |
+| `guard-workloads` | Checks Kubernetes manifests, Helm charts and Kustomize overlays against your cluster and fixes the files | [k8s-guardian](https://github.com/andronaft/k8s-guardian) ([site](https://zhukovskyi.space/tools/k8s-guardian/)) |
 
 ## Install
 
@@ -15,3 +15,5 @@ kubectl guard-workloads --help
 ```
 
 The manifest in `plugins/` is copied from `docs/krew/` in the k8s-guardian repo on each release.
+
+More about the tools: [zhukovskyi.space/tools](https://zhukovskyi.space/tools/).
